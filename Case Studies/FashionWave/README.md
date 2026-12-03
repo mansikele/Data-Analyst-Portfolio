@@ -90,7 +90,7 @@ UPI was the most preferred payment method.
 ![Banner](Assets/Banner.png)
 
 ### Executive Summary
-![Executive Summary](Assets/executive-summary.png)
+![Executive Summary](Assets/Executive%20Summary.png)
 
 ### Product Performance
 ![Product Performance](Assets/product-performance.png)
@@ -100,6 +100,7 @@ UPI was the most preferred payment method.
 For the complete analysis, visualizations, and strategic recommendations, refer to the project report:
 
 [**View FashionWave Retail Sales Analysis (PDF)**](FashionWave%20Retail%20Sales%20Analysis.pdf)
+
 
 ## 🎯 Project Outcome
 
