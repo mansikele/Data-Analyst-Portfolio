@@ -90,7 +90,7 @@ UPI was the most preferred payment method.
 ![Banner](Assets/Banner.png)
 
 ### Executive Summary
-![Executive Summary](Assets/executive summary.png)
+![Executive Summary](Assets/executive-summary.png)
 
 ### Product Performance
 ![Product Performance](Assets/product-performance.png)
