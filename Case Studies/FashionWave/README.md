@@ -83,16 +83,17 @@ UPI was the most preferred payment method.
 - Introduce loyalty rewards and personalized offers for returning customers.
 - Use customer segmentation to design targeted marketing campaigns.
 
+
 ## 📷 Project Screenshots
 
+### Banner
+![Banner](Assets/Banner.png)
+
 ### Executive Summary
-![Executive Summary](Assets/executive-summary.png)
+![Executive Summary](Assets/executive summary.png)
 
 ### Product Performance
 ![Product Performance](Assets/product-performance.png)
-
-### Discount Analysis
-![Discount Analysis](Assets/discount-analysis.png)
 
 ## 📄 Detailed Analysis
 
