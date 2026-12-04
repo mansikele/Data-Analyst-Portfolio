@@ -1,5 +1,5 @@
 # 👗 FashionWave – Retail Sales Analysis
-### Banner
+
 ![Banner](Assets/Banner.png)
 
 ## 📌 Project Overview
