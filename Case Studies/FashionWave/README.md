@@ -1,4 +1,6 @@
 # 👗 FashionWave – Retail Sales Analysis
+### Banner
+![Banner](Assets/Banner.png)
 
 ## 📌 Project Overview
 
@@ -85,9 +87,6 @@ UPI was the most preferred payment method.
 
 
 ## 📷 Project Screenshots
-
-### Banner
-![Banner](Assets/Banner.png)
 
 ### Executive Summary
 ![Executive Summary](Assets/Executive%20Summary.png)
